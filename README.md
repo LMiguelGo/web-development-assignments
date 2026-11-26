@@ -11,6 +11,7 @@ Repositorio para el almacenamiento, versionado y entrega de talleres, laboratori
 | **18/08/2026** | Replica de la portada de Mercado Libre | Maquetación con HTML puro y comparación de resultados con Gemini y Claude | [`2026-08-18_plain-html/`](./2026-08-18_plain-html) |
 | **18/08/2026** | Replica de la portada de Mercado Libre | Maquetación con HTML y CSS (No JavaScript) y comparación de resultados con ChatGPT y v0 | [`2026-08-31_css-html/`](./2026-08-31_css-html) |
 | **18/08/2026** | Autocompletado y Validación de Direcciones IP | Entrada asistida con puntuación automática y validación en tiempo real (IPv6 / IPv4) | [`2026-08-18_ip-autocompletion/`](./2026-08-18_ip-autocompletion) |
+| **31/08/2026** | Curso de Repaso de JavaScript en JSchallenger | Retos prácticos de JavaScript, comprendiendo la sintaxis, control de flujo, manipulación del DOM y Eventos. | [`2026-08-31_repaso_java_script/`](./2026-08-31_repaso_java_script) |
 
 ---
 
